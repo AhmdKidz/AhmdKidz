@@ -1,44 +1,43 @@
-# Hi, I'm Ahmediks Rayhan Solihin 👋
+# Ahmediks Rayhan Solihin
 
-**Data Analytics · Operational KPI Dashboards · Excel & Google Sheets Automation**  
-*Mathematics Graduate · SCM Digitalization & Data Analytics · Bangkit 2024 Cloud Computing Alumni*
+**SCM Digitalization & Data Analytics · Mathematics Graduate · Process Automation & BI**
 
-I turn messy spreadsheets, repetitive manual reporting, and disconnected tracking files into **clean master data, automated Excel/Google Sheets tools, and interactive dashboards**.
-
----
-
-### 🛠️ Freelance & Technical Services
-
-- **📊 Operational & KPI Dashboards** — Interactive web dashboards (`React`, `TypeScript`, `Recharts`, `SQLite` / `Google Sheets`) and `Power BI` models for SLA tracking, vendor evaluation, and project monitoring.
-- **⚡ Excel & Google Sheets Automation** — Custom **Excel Task Pane Add-ins (`Office.js`)**, **Google Apps Script Web Apps**, Power Query pipelines, and error-proof spreadsheet tools with audit logging.
-- **🧹 Data Cleansing & Analytics** — High-volume log auditing (100k+ rows), master data taxonomy standardization, and quantitative optimization modeling (`Python`, `SQL`, `Excel`).
-- **🤖 Scheduled Workflow Automation** — Automated Python & GitHub Actions pipelines synced with Google Sheets.
+I build practical data tools, automated Excel and Google Sheets workflows, and operational dashboards that help teams cut manual reporting work and make decisions from cleaner data.
 
 ---
 
-### 🚀 Featured Projects & Live Demos
+### What I Build
 
-| Project | Stack | Live / Code | Highlights |
+- **Operational & KPI Dashboards:** Interactive reporting apps in React, TypeScript, Recharts, SQLite, Power BI, and Google Sheets for SLA monitoring, vendor evaluation, and contract tracking.
+- **Excel & Google Sheets Automation:** Cloud-hosted Excel Task Pane Add-ins (`Office.js`), Google Apps Script web apps, Power Query pipelines, and structured validation templates with audit logs.
+- **Data Cleansing & Quantitative Analysis:** Auditing large operational logs (100,000+ rows), standardizing master vendor and catalog taxonomies, and applying quantitative models (Python, SQL, Excel, MATLAB, Minitab).
+- **Scheduled Workflows:** Lightweight Python and GitHub Actions pipelines synced with Google Sheets.
+
+---
+
+### Selected Projects & Live Demos
+
+| Project | Stack | Links | Overview |
 |---|---|---|---|
-| **Vendor SLA & Verification Analytics Dashboard** | `React 19` · `TypeScript` · `TanStack Table` · `Recharts` · `Express` · `SQLite` · `SheetJS` | [Live Demo](https://ahmdkidz.github.io/dashboard-sla-verifikasi-rekanan/) · [Repo](https://github.com/AhmdKidz/dashboard-sla-verifikasi-rekanan) | 7-page SLA command center with synthetic demo loader, bottleneck comparison, timeline audit drawer, and `.xlsx` export. |
-| **Catalog Classification Review Excel Add-in** | `Office.js` · `JavaScript` · `Cloudflare Pages` · `Node Test` | [Repo](https://github.com/AhmdKidz/katalog-revisi-addin) | Excel Desktop & Online task pane to validate/fix 3-level taxonomies, auto-move rows, highlight edits, and log changes. |
-| **Vendor Performance & Scorecard Prototype** | `Vanilla JS` · `Single-File Web App` | [Live Demo](https://ahmdkidz.github.io/dashboard-penyedia/) · [Repo](https://github.com/AhmdKidz/dashboard-penyedia) | Zero-dependency responsive KPI scorecard with weighted evaluation across 5 vendor categories and dark/light mode. |
-| **Threads Content & Affiliate Studio** | `HTML` · `Tailwind CSS` · `Python` · `GitHub Actions` | [Live Demo](https://ahmdkidz.github.io/shopee-threads-automation/) · [Repo](https://github.com/AhmdKidz/shopee-threads-automation) | Copywriting template engine, visual prompt builder, and scheduled GitHub Actions workflow. |
+| **Vendor SLA Verification Dashboard** | `React 19` · `TypeScript` · `TanStack Table` · `Recharts` · `Express` · `SQLite` · `SheetJS` | [Live Demo](https://ahmdkidz.github.io/dashboard-sla-verifikasi-rekanan/) · [Repo](https://github.com/AhmdKidz/dashboard-sla-verifikasi-rekanan) | Multi-page SLA tracking dashboard with built-in synthetic demo data, bottleneck comparisons, timeline inspection drawer, and `.xlsx` export. |
+| **Catalog Classification Review Add-in** | `Office.js` · `JavaScript` · `Cloudflare Pages` · `Node Test` | [Repo](https://github.com/AhmdKidz/katalog-revisi-addin) | Excel Desktop and Online task pane for reviewing and correcting 3-level resource taxonomies with cell highlighting, auto-grouping, and an audit log sheet. |
+| **Vendor Performance Scorecard** | `Vanilla JS` · `Single-File Web App` | [Live Demo](https://ahmdkidz.github.io/dashboard-penyedia/) · [Repo](https://github.com/AhmdKidz/dashboard-penyedia) | Zero-dependency responsive dashboard for weighted vendor scoring across five supplier categories, satisfaction index tracking, and dark/light mode. |
+| **Threads Content & Affiliate Studio** | `HTML` · `Tailwind CSS` · `Python` · `GitHub Actions` | [Live Demo](https://ahmdkidz.github.io/shopee-threads-automation/) · [Repo](https://github.com/AhmdKidz/shopee-threads-automation) | Copywriting template generator, visual prompt studio, and scheduled GitHub Actions workflow. |
 
 ---
 
-### 🧰 Core Stack
+### Core Stack
 
-- **Data & BI:** Python, SQL, Microsoft Power BI, Power Query, Advanced Excel, SPSS, Minitab, Mathematical Modeling
-- **Apps & Automation:** TypeScript, JavaScript, React, Vite, Tailwind CSS, Office.js (Excel Add-ins), Google Apps Script, Node.js, Express, SQLite
+- **Data & Analytics:** Python, SQL, Microsoft Power BI, Power Query, Advanced Excel, SPSS, Minitab, MATLAB
+- **Apps & Automation:** TypeScript, JavaScript, React, Vite, Tailwind CSS, Office.js, Google Apps Script, Node.js, Express, SQLite
 - **Cloud & Design:** Google Cloud Platform (GCP), Cloudflare Pages, GitHub Actions, Git, Figma
 
 ---
 
-### 📬 Let's Work Together
+### Connect
 
-Need to automate repetitive Excel/Google Sheets workflows or build a clean KPI dashboard for your team?
+Open to connecting and discussing data analytics, supply chain digitalization, business intelligence, and process automation projects.
 
-- 💼 **LinkedIn:** [linkedin.com/in/ahmediks](https://www.linkedin.com/in/ahmediks)
-- 📧 **Email:** ahmediksrayhan@gmail.com
-- 📍 **Location:** Bekasi / Jakarta, Indonesia (Open to Remote Freelance & Part-Time Projects)
+- **LinkedIn:** [linkedin.com/in/ahmediks](https://www.linkedin.com/in/ahmediks)
+- **Email:** ahmediksrayhan@gmail.com
+- **Location:** Bekasi / Jakarta, Indonesia
